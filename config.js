@@ -94,7 +94,7 @@ window.PARTY = {
     { id: "beauty-gift-card", open: true, category: "beauty", price: "any", title: "Sephora or MECCA gift card", note: "Any amount is welcome!" },
     { id: "matcha-hojicha", category: "home", price: "any", title: "Matcha or hojicha", note: "Matcha or roasted green tea powder for making lattes at home." },
 
-    { id: "black-opium", category: "beauty", price: "any", title: "YSL Black Opium perfume" },
+    { id: "black-opium", category: "beauty", price: "any", title: "YSL Black Opium perfume (30 mL)" },
 
     // ---- open ideas (can't be claimed) ----
     { id: "cooking",   open: true, category: "home",      price: "any", title: "Anything cooking related" },
