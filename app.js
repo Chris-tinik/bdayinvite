@@ -310,8 +310,12 @@
     const list = $("wish-list");
     list.replaceChildren();
 
-    // Claimable items first (in config order), open ideas last.
-    const ordered = [...ITEMS.filter((i) => !i.open), ...ITEMS.filter((i) => i.open)];
+    // Available claimable gifts first, open ideas next, claimed gifts last.
+    const ordered = [
+      ...ITEMS.filter((i) => !i.open && !claims[i.id]),
+      ...ITEMS.filter((i) => i.open),
+      ...ITEMS.filter((i) => !i.open && claims[i.id])
+    ];
     const shown = ordered.filter((i) =>
       matchesCat(i, filter.cat) && matchesPrice(i, filter.price) && !(filter.hideClaimed && !i.open && claims[i.id])
     );
