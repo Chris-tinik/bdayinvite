@@ -92,7 +92,7 @@ window.PARTY = {
     { id: "basics",            category: "clothes",   price: "under-50",      title: "Some basics, like a plain shirt", note: "Size S/M. Glassons is totally fine." },
 
     { id: "beauty-gift-card", open: true, category: "beauty", price: "any", title: "Sephora or MECCA gift card", note: "Any amount is welcome!" },
-    { id: "matcha-hojicha", open: true, category: "home", price: "any", title: "Matcha or hojicha", note: "Matcha or roasted green tea powder for making lattes at home." },
+    { id: "matcha-hojicha", category: "home", price: "any", title: "Matcha or hojicha", note: "Matcha or roasted green tea powder for making lattes at home." },
 
     // ---- open ideas (can't be claimed) ----
     { id: "cooking",   open: true, category: "home",      price: "any", title: "Anything cooking related" },
