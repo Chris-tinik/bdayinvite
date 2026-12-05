@@ -96,6 +96,8 @@ window.PARTY = {
 
     { id: "black-opium", category: "beauty", price: "any", title: "YSL Black Opium perfume (30 mL)" },
 
+    {"id":"ecoy-quilt-cover","category":"home","price":"any","title":"Ecoy bamboo quilt cover set","note":"Either of these two options would be lovely — just one set!","links":[{"label":"Option 1 – Sateen bamboo stripes","url":"https://ecoy.com.au/products/sateen-bamboo-quilt-cover-set-stripes?variant=50912343589116"},{"label":"Option 2 – Bamboo quilt cover","url":"https://ecoy.com.au/products/quilt-cover?variant=48656800874748"}]},
+
     // ---- open ideas (can't be claimed) ----
     { id: "cooking",   open: true, category: "home",      price: "any", title: "Anything cooking related" },
     { id: "house",     open: true, category: "home",      price: "any", title: "Anything nice for the house" },
