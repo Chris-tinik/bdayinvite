@@ -100,6 +100,8 @@ window.PARTY = {
 
     {"id":"yukihira-saucepan","category":"home","price":"any","title":"Japanese Yukihira saucepan (16 cm)","note":"Doesn't have to be this exact one or brand — anything similar is great!","link":"https://mycookware.com.au/products/yoshikawa-yukihira-induction-saucepan-16cm?variant=7252891336739"},
 
+    {"id":"scalp-brush","category":"beauty","price":"under-50","title":"Scalp brush / scalp massager","note":"Any brand is fine!"},
+
     // ---- open ideas (can't be claimed) ----
     { id: "cooking",   open: true, category: "home",      price: "any", title: "Anything cooking related" },
     { id: "house",     open: true, category: "home",      price: "any", title: "Anything nice for the house" },
