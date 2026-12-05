@@ -280,6 +280,13 @@
       a.href = item.link; a.target = "_blank"; a.rel = "noopener";
       meta.appendChild(a);
     }
+    if (Array.isArray(item.links)) {
+      item.links.forEach((link) => {
+        const a = el("a", null, link.label);
+        a.href = link.url; a.target = "_blank"; a.rel = "noopener";
+        meta.appendChild(a);
+      });
+    }
     if (meta.childNodes.length) main.appendChild(meta);
     if (item.note) main.appendChild(el("span", "wish-note", item.note));
     return main;
