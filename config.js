@@ -96,7 +96,7 @@ window.PARTY = {
 
     { id: "black-opium", category: "beauty", price: "any", title: "YSL Black Opium perfume (30 mL)" },
 
-    {"id":"ecoy-quilt-cover","category":"home","price":"any","title":"Ecoy bamboo quilt cover set","note":"Either of these two options would be lovely — just one set!","links":[{"label":"Option 1 – Sateen bamboo stripes","url":"https://ecoy.com.au/products/sateen-bamboo-quilt-cover-set-stripes?variant=50912343589116"},{"label":"Option 2 – Bamboo quilt cover","url":"https://ecoy.com.au/products/quilt-cover?variant=48656800874748"}]},
+    {"id":"ecoy-quilt-cover","category":"home","price":"any","title":"Ecoy bamboo quilt cover set","note":"Preferred colourway: Sandy Reef Stripe. Either of these two options would be lovely — just one set!","links":[{"label":"Option 1 – Sateen bamboo stripes","url":"https://ecoy.com.au/products/sateen-bamboo-quilt-cover-set-stripes?variant=50912343589116"},{"label":"Option 2 – Bamboo quilt cover","url":"https://ecoy.com.au/products/quilt-cover?variant=48656800874748"}]},
 
     {"id":"yukihira-saucepan","category":"home","price":"any","title":"Japanese Yukihira saucepan (16 cm)","note":"Doesn't have to be this exact one or brand — anything similar is great!","link":"https://mycookware.com.au/products/yoshikawa-yukihira-induction-saucepan-16cm?variant=7252891336739"},
 
