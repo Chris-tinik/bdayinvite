@@ -102,6 +102,9 @@ window.PARTY = {
 
     {"id":"scalp-brush","category":"beauty","price":"under-50","title":"Scalp brush / scalp massager","note":"Any brand is fine!"},
 
+    {"id":"stainless-steel-cutting-board","category":"home","price":"any","title":"Stainless steel cutting board with countertop edge","note":"The kind with a bent lip that hooks over the edge of the kitchen countertop."},
+    {"id":"wooden-cutting-board","category":"home","price":"any","title":"Wooden cutting board","note":"A sturdy wooden chopping board."},
+
     // ---- open ideas (can't be claimed) ----
     { id: "cooking",   open: true, category: "home",      price: "any", title: "Anything cooking related" },
     { id: "house",     open: true, category: "home",      price: "any", title: "Anything nice for the house" },
